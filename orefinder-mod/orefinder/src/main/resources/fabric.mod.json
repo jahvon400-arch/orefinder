@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "orefinder",
+  "version": "${version}",
+  "name": "Ore Finder",
+  "description": "Press Y to make one chosen ore glow through blocks. Press U to choose the ore.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.orefinder.client.OreFinderClient"],
+    "modmenu": ["com.orefinder.client.ModMenuIntegration"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": { "modmenu": "*" }
+}
